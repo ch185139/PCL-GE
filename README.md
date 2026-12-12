@@ -1,6 +1,6 @@
 # Plain Craft Launcher GE (PCL GE)
 第三方基于Plain Craft Luancher (PCL)独立进行二次创作的修改版,非官方作品,不与Mojang/Microsoft关联。
-本项目 Plain Craft Luancher GE (PCL GE) 基于 Meloong-Git/PCL tag 2.14.0.0(移除MC下载前最后一版公共开源码,地址:https://github.com/Meloong-Git/PCL/tree/2.14.0.0)修改，技术线 VB.NET+WPF/.NET Framework 4.8,长期维护，源码公开。
+本项目 Plain Craft Luancher GE (PCL GE) 基于 Meloong-Git/PCL tag 2.14.0.0(移除MC下载前最后一版公共开源码,地址:https://github.com/Meloong-Git/PCL/tree/2.14.0.0) 修改，技术线 VB.NET+WPF/.NET Framework 4.8,长期维护，源码公开。
 
 一、 声明与合规
 1. 遵守《PCL分发许可》+《PCL存储库合理使用指南》LICENCE,文件在仓库中可见,原文件地址:https://github.com/Meloong-Git/PCL/biob/main/LICENCE
@@ -14,7 +14,7 @@
 5.Windows主色相保持蓝色、不出现类赞助解锁的主题表现;图标主题资源全量替换为蓝系带PCL GE字样、不沿用原视觉到会误认;不分发快照版PCL
 
 6.使用者自填Key声明：
-  CurseForge相关功能由使用者自己填 CurseForge API Key,Key只在使用者本地保存，不进行任何形式的上传，使用者自行阅读同意CurseForge第三方API条款、审核制可能不通过，不承诺Key可获批或资源一定可用、未填写或取消时相关资源走Modrinth,如果在已有一个Key的情况下更改Key，那你以前的Key在本地会清除!!!请使用时谨慎决定!!!仓库中有申请教程地址(https://github.com/ch185139/Curseforge.API.Keyshenqingjc),启动器关于页也有申请API Key的地址(https://support.curseforge.com/en/support/solutions/articles/9000208346-about-the-curseforge-api-and-how-to-apply-for-a-key),无Key的用户自己申请!!!启动器不以任何形式提供任何CurseForge API Key!!!
+  CurseForge相关功能由使用者自己填 CurseForge API Key,Key只在使用者本地保存，不进行任何形式的上传，使用者自行阅读同意CurseForge第三方API条款、审核制可能不通过，不承诺Key可获批或资源一定可用、未填写或取消时相关资源走Modrinth,如果在已有一个Key的情况下更改Key，那你以前的Key在本地会清除!!!请使用时谨慎决定!!!仓库中有申请教程地址(https://github.com/ch185139/Curseforge.API.Keyshenqingjc) ,启动器关于页也有申请API Key的地址(https://support.curseforge.com/en/support/solutions/articles/9000208346-about-the-curseforge-api-and-how-to-apply-for-a-key) ,无Key的用户自己申请!!!启动器不以任何形式提供任何CurseForge API Key!!!
 
 7.正版提示:
   不能代替正版，请考虑购买正版Minecraft
@@ -24,7 +24,7 @@ https://meloong.com/afd/a/LTCat
 
 二、 功能概述
 基线2.14.0.0已有功能全量保留，仅两处删除:
-1. 自动收集:遥测/埋点/使用统计/环境信息采集/崩溃自动回传/行为上报，仅保留自动更新(自动更新指向自有仓库，仓库地址:https://github.com/ch185139/PCL-GE)、下载请求、登录必须请求、使用者主动触发的操作。
+1. 自动收集:遥测/埋点/使用统计/环境信息采集/崩溃自动回传/行为上报，仅保留自动更新(自动更新指向自有仓库，仓库地址:https://github.com/ch185139/PCL-GE) 、下载请求、登录必须请求、使用者主动触发的操作。
 2. 新功能投票:入口、页面、卡片、请求、文案全部删除
   删除后Plain Craft Launcher GE (PCL GE) 不向任何第三方静默上报使用者数据，也不引入替代统计SDK。
 3. Plain Craft Launcher GE(PCL GE)新增：
