@@ -1,6 +1,6 @@
 # Plain Craft Launcher GE (PCL GE)
-第三方基于Plain Craft Luancher (PCL)独立进行二次创作的修改版,非官方作品,不与Mojang/Microsoft关联。
-本项目 Plain Craft Luancher GE (PCL GE) 基于 Meloong-Git/PCL tag 2.14.0.0(移除MC下载前最后一版公共开源码,地址:https://github.com/Meloong-Git/PCL/tree/2.14.0.0) 修改，技术线 VB.NET+WPF/.NET Framework 4.8,长期维护，源码公开。
+第三方基于Plain Craft Launcher (PCL)独立进行二次创作的修改版,非官方作品,不与Mojang/Microsoft关联。
+本项目 Plain Craft Launcher GE (PCL GE) 基于 Meloong-Git/PCL tag 2.14.0.0(移除MC下载前最后一版公开源码,地址:https://github.com/Meloong-Git/PCL/tree/2.14.0.0) 修改，技术线 VB.NET+WPF/.NET Framework 4.8,长期维护，源码公开。
 
 一、 声明与合规
 1. 遵守《PCL分发许可》+《PCL存储库合理使用指南》LICENCE,文件在仓库中可见,原文件地址:https://github.com/Meloong-Git/PCL/blob/main/LICENCE
@@ -11,7 +11,7 @@
 4.本项目非官方产品/版权信息:
   非MINECRAFT官方产品，未经MOJANG 或 MICROSOFT批准，也不与其关联。
 
-5.Windows主色相保持蓝色、不出现类赞助解锁的主题表现;图标主题资源全量替换为蓝系带PCL GE字样、不沿用原视觉到会误认;不分发快照版PCL
+5.Windows主色相保持蓝色、不出现类赞助解锁的主题表现;图标主题资源全量替换为蓝系带PCL GE字样、不沿用原视觉到会被误认;不分发快照版PCL
 
 6.使用者自填Key声明：
   CurseForge相关功能由使用者自己填 CurseForge API Key,Key只在使用者本地保存，不进行任何形式的上传，使用者自行阅读同意CurseForge第三方API条款、审核制可能不通过，不承诺Key可获批或资源一定可用、未填写或取消时相关资源走Modrinth,如果在已有一个Key的情况下更改Key，那你以前的Key在本地会清除!!!请使用时谨慎决定!!!仓库中有申请教程地址(https://github.com/ch185139/Curseforge.API.Keyshenqingjc) ,启动器关于页也有申请API Key的地址(https://support.curseforge.com/en/support/solutions/articles/9000208346-about-the-curseforge-api-and-how-to-apply-for-a-key) ,无Key的用户自己申请!!!启动器不以任何形式提供任何CurseForge API Key!!!
@@ -28,7 +28,7 @@ https://meloong.com/afd/a/LTCat
 2. 新功能投票:入口、页面、卡片、请求、文案全部删除
   删除后Plain Craft Launcher GE (PCL GE) 不向任何第三方静默上报使用者数据，也不引入替代统计SDK。
 3. Plain Craft Launcher GE(PCL GE)新增：
-3.1 登录:保留原生正版(微软) +离线;新赠外置登录 (authlib-injector/自定义Yggdrasil)。不预置任何认证服务器，地址一律玩家自填或拖入 authlib-injector:yggdrasil-server:前缀补全;不代管账号密码
+3.1 登录:保留原生正版(微软) +离线;新增外置登录 (authlib-injector/自定义Yggdrasil)。不预置任何认证服务器，地址一律玩家自填或拖入 authlib-injector:yggdrasil-server:前缀补全;不代管账号密码
 3.2 联机:内置P2P陶瓦联机 (EasyTier/Scaffolding),只直连，不提供中继节点、公网房间或服务器中转
 3.3 下载页:新增地图下载入口，走CurseForge社区;Key 由使用者自填，无Key/取消时资源走Modrinth
 3.4 百宝箱:独立保留页，全部条目免费可用，当前仅2个槽位
@@ -36,10 +36,10 @@ https://meloong.com/afd/a/LTCat
 
 三、 CurseForge API Key是怎么运作的
 Plain Craft Launcher GE 不内置、不带管、不回传任何人的Key。使用者自己申请、自己同意条款、自己填在本地。
-1. 打开下载页->填=读本地Key
+1. 打开下载页->读本地Key
 2. 为空->弹填写界面 (密码掩码+怎么申请Key+确认/取消)
 3. 确认->存本地->自动刷新一次资源->之后都走这个Key
-4. 没有Key或点取消->只走Modrinth;CurseForge区与地图显示“目前不可用,请到设置页填写(本次不在重复弹，下次进入下载页仍给一次机会)”
+4. 没有Key或点取消->只走Modrinth;CurseForge区与地图显示“目前不可用,请到设置页填写(本次不再重复弹，下次进入下载页仍给一次机会)”
 5. 设置页:未填过显示输入框;已填过不回显,只显示修改Key
 6. 修改Key两段确认:输入新Key确认后二次确认通过后删除旧Key,沿用新Key   Key存进本地用户级位置 %AppData%\PCL GE\,不进exe、不进仓库、不进日志、不回传、不写.minecraft;客户端直连CurseForge(x-api-key),启动器不做中转、不缓存API数据。完整说明见docs/CurseForge_API_Key_申请与填写.md。
 
