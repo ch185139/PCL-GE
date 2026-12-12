@@ -35,7 +35,7 @@ https://meloong.com/afd/a/LTCat
 3.5 关于页:新增Key声明、联机声明、Key申请地址、LICENCE/源码/workflow 并列链接(workflow完整地址:https://github.com/ch185139/PCL-GE/blob/main/.github/workflows/build.yml)
 
 三、 CurseForge API Key是怎么运作的
-Plain Craft Launcher GE 不内置、不带管、不回传任何人的Key。使用者自己申请、自己同意条款、自己填在本地。
+Plain Craft Launcher GE 不内置、不代管、不回传任何人的Key。使用者自己申请、自己同意条款、自己填在本地。
 1. 打开下载页->读本地Key
 2. 为空->弹填写界面 (密码掩码+怎么申请Key+确认/取消)
 3. 确认->存本地->自动刷新一次资源->之后都走这个Key
