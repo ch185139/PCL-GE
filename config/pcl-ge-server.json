@@ -1,0 +1,19 @@
+{
+  "_ready": true,
+  "_note": "PCL GE 联机配置。默认已可用：全部为 EasyTier 官方公开地址，GE 不编造任何节点。若你有自己的发现节点或下载镜像，改 Link 段即可覆盖；把 _ready 改为 false 则启动器回退到代码内置的同一套默认配置。字段含义见 docs/构建与开工前检查.md。",
+  "Link": {
+    "Argument": "",
+    "DiscoverPeer": "tcp://public.easytier.cn:11010",
+    "DiscoverPeerId": 0,
+    "PeersBlackList": [],
+    "Peers": [],
+    "RandomPeer": 0,
+    "MandatoryPeers": [],
+    "EasyTierVersion": 264,
+    "Downloads": [
+      "https://github.com/EasyTier/EasyTier/releases/download/v2.6.4/easytier-windows-{arch}-v2.6.4.zip"
+    ],
+    "DisableReason2": "",
+    "MinVersionCode": 0
+  }
+}

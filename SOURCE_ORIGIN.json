@@ -1,0 +1,20 @@
+{
+  "project": "Plain Craft Launcher GE (PCL GE)",
+  "ge_version": "0.1.0",
+  "upstream": {
+    "repository": "https://github.com/Meloong-Git/PCL",
+    "tag": "2.14.0.0",
+    "commit": "ade6e04c6eab65e945b0fc51faae1ba8e714245c",
+    "note": "移除 MC 下载前最后一个公开版本"
+  },
+  "technology": "VB.NET + WPF / .NET Framework 4.8",
+  "licence": {
+    "file": "LICENCE",
+    "note": "仓库内《PCL 分发有限许可》与《PCL 存储库合理使用指南》原文一字未改",
+    "legal_notice_url": "https://shimo.im/docs/rGrd8pY8xWkt6ryW",
+    "upstream_licence_url": "https://github.com/Meloong-Git/PCL/blob/main/LICENCE"
+  },
+  "distribution": "第三方基于 PCL 独立二次创作修改版，源码公开",
+  "credentials": "公开源码零凭据值；CurseForge API Key 由使用者运行时自行填写并仅存本机",
+  "repo_url_placeholder": "https://github.com/ch185139/PCL-GE"
+}
