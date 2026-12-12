@@ -1,0 +1,37 @@
+
+# 仅手动触发；不自动发 Release、不推镜像、不注入密钥、不使用上游发布密钥
+on:
+  workflow_dispatch:
+    inputs:
+      configuration:
+        description: '构建配置'
+        required: true
+        default: 'Release'
+        type: choice
+        options:
+          - Release
+          - Debug
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: 检出源码（MeloongCore / PCLCS 已随仓库分发）
+        uses: actions/checkout@v4
+
+      - name: 安装 .NET Framework 4.8 目标包与 VS 构建工具
+        uses: microsoft/setup-msbuild@v2
+
+      - name: 还原 NuGet
+        run: nuget restore "Plain Craft Launcher GE.sln"
+
+      - name: 构建
+        run: msbuild "Plain Craft Launcher GE.sln" /p:Configuration=${{ inputs.configuration }} /p:Platform="Any CPU" /m
+
+      - name: 上传 exe 产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: PCL-GE-${{ inputs.configuration }}
+          path: |
+            **/bin/**/*.exe
+            !**/obj/**
