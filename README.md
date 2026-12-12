@@ -3,7 +3,7 @@
 本项目 Plain Craft Luancher GE (PCL GE) 基于 Meloong-Git/PCL tag 2.14.0.0(移除MC下载前最后一版公共开源码,地址:https://github.com/Meloong-Git/PCL/tree/2.14.0.0) 修改，技术线 VB.NET+WPF/.NET Framework 4.8,长期维护，源码公开。
 
 一、 声明与合规
-1. 遵守《PCL分发许可》+《PCL存储库合理使用指南》LICENCE,文件在仓库中可见,原文件地址:https://github.com/Meloong-Git/PCL/biob/main/LICENCE
+1. 遵守《PCL分发许可》+《PCL存储库合理使用指南》LICENCE,文件在仓库中可见,原文件地址:https://github.com/Meloong-Git/PCL/blob/main/LICENCE
 2. 本项目沿用 PCL法律声明 (用户协议与免责声明沿用,GE第三方修改版免责)，地址详见:https://shimo.im/docs/rGrd8pY8xWkt6ryW
 3. 陶瓦联机声明:
    联机功能基于EasyTier的P2P直连，不取代Java版服务器，稳定性低于中继方案，非官方产品。Plain Craft Launcher GE(PCL GE)仅提供点对点直连，不提供任何中继节点、公网房间或服务器中转。
@@ -32,7 +32,7 @@ https://meloong.com/afd/a/LTCat
 3.2 联机:内置P2P陶瓦联机 (EasyTier/Scaffolding),只直连，不提供中继节点、公网房间或服务器中转
 3.3 下载页:新增地图下载入口，走CurseForge社区;Key 由使用者自填，无Key/取消时资源走Modrinth
 3.4 百宝箱:独立保留页，全部条目免费可用，当前仅2个槽位
-3.5 关于页:新增Key声明、联机声明、Key申请地址、LICENCE/源码/workflow 并列链接(workflow完整地址:https://github.com/ch185139/PCL-GE/.github/workflows/build.yml)
+3.5 关于页:新增Key声明、联机声明、Key申请地址、LICENCE/源码/workflow 并列链接(workflow完整地址:https://github.com/ch185139/PCL-GE/blob/main/.github/workflows/build.yml)
 
 三、 CurseForge API Key是怎么运作的
 Plain Craft Launcher GE 不内置、不带管、不回传任何人的Key。使用者自己申请、自己同意条款、自己填在本地。
