@@ -1,6 +1,7 @@
 # Plain Craft Launcher GE (PCL GE)
 第三方基于Plain Craft Launcher (PCL)独立进行二次创作的修改版,非官方作品,不与Mojang/Microsoft关联。
 本项目 Plain Craft Launcher GE (PCL GE) 基于 Meloong-Git/PCL tag 2.14.0.0(移除MC下载前最后一版公开源码,地址:https://github.com/Meloong-Git/PCL/tree/2.14.0.0) 修改，技术线 VB.NET+WPF/.NET Framework 4.8,长期维护，源码公开。
+下载:https://github.com/ch185139/PCL-GE/releases/latest (解压即用，推荐Windows 10/11 64位+.NET Framework 4.8)
 
 一、 声明与合规
 1. 遵守《PCL分发许可》+《PCL存储库合理使用指南》LICENCE,文件在仓库中可见,原文件地址:https://github.com/Meloong-Git/PCL/blob/main/LICENCE
